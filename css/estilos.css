@@ -5,10 +5,6 @@
     --color-borde: #e2e2e2;
 }
 
-* {
-    box-sizing: border-box;
-}
-
 body {
     margin: 0;
     font-family: "Segoe UI", system-ui, sans-serif;
@@ -115,4 +111,10 @@ body {
 .total {
     margin-top: 1.5rem;
     font-size: 1.1rem;
+}
+
+/* --- Ajustes de contraste del logotipo --- */
+.cabecera h1 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }

@@ -35,7 +35,6 @@ function pintarCatalogo(productos) {
     }
 }
 
-
 function filtrarDisponibles(productos) {
     return productos.filter(function (producto) {
         return producto.precio < 100;
